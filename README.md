@@ -24,4 +24,5 @@ The task demonstrates the use of SQL JOIN operations in MySQL.
 3. View the outputs of each JOIN query
 
 ## Author
-Pratik Date
+Om Dhakne
+
